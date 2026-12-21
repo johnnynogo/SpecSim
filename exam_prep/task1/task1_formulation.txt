@@ -1,0 +1,1 @@
+describe a circuit with output f = a XOR b when en = '1', otherwise f = '0'. Write it once as a concurrent signal assignment, then as an equivalent process. Get the sensitivity list right.
