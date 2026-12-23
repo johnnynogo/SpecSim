@@ -1,0 +1,1 @@
+Code (on paper). Write the architecture of a structural 4-bit ripple-carry adder Add4 built from the fulladder entity. Ports: A, B : IN std_logic_vector(3 DOWNTO 0), Ci : IN std_logic, S : OUT std_logic_vector(3 DOWNTO 0), Co : OUT std_logic. Use named association in the port maps, and declare the internal carry signals you need.

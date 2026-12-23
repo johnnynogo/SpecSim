@@ -1,0 +1,1 @@
+Code (on paper, no slides first). Write an 8-bit adder with carry-in and carry-out using numeric_std. Ports: A, B : IN std_logic_vector(7 DOWNTO 0), Ci : IN std_logic, S : OUT std_logic_vector(7 DOWNTO 0), Co : OUT std_logic. Use a process with a variable.

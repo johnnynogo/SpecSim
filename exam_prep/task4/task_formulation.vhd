@@ -1,0 +1,3 @@
+6. Code (on paper). Write an N-bit ripple-carry adder AddN using a generic N and FOR ... GENERATE, with your fulladder (a, b, ci : IN, s, co : OUT) as the component and named association. Ports: A, B : IN std_logic_vector(N-1 DOWNTO 0), Ci : IN std_logic, S : OUT std_logic_vector(N-1 DOWNTO 0), Co : OUT std_logic.
+
+Hint: if you declare the carries as a vector c(0 TO N) and connect c(0) and c(N) to the ports, you might not need IF ... GENERATE at all.
