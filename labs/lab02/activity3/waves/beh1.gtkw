@@ -1,0 +1,25 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+[*] Sun Dec 27 09:36:01 2026
+[*]
+[dumpfile] "/Users/johnnynogo/Downloads/_SpecSim/SpecSim/labs/lab02/activity3/tb_priority_encoder_4_to_2.fst"
+[dumpfile_mtime] "Sun Dec 27 09:35:09 2026"
+[dumpfile_size] 410
+[savefile] "/Users/johnnynogo/Downloads/_SpecSim/SpecSim/labs/lab02/activity3/waves/beh1.gtkw"
+[timestart] 0
+[size] 1800 1098
+[pos] -1 -1
+*-24.440998 -1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+[sst_width] 255
+[signals_width] 120
+[sst_expanded] 1
+[sst_vpaned_height] 333
+@28
+tb_priority_encoder_4_to_2.active_s
+tb_priority_encoder_4_to_2.code_s[1:0]
+tb_priority_encoder_4_to_2.req0_s
+tb_priority_encoder_4_to_2.req1_s
+tb_priority_encoder_4_to_2.req2_s
+tb_priority_encoder_4_to_2.req3_s
+[pattern_trace] 1
+[pattern_trace] 0

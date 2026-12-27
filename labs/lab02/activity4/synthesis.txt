@@ -1,0 +1,21 @@
+Circuit                         | Inputs [#] | Outputs [#] | BELs [#] | Maximum Working Frequency [MHz] |
+---------------------------------------------------------------------------------------------------------------------
+8:1 multiplexer
+dataflow (WHEN ELSE)
+dataflow (WITH SELECT)
+behavioural (IF THEN ELSIF)
+behavioural (CASE WHEN)
+Structural
+---------------------------------------------------------------------------------------------------------------------
+3:8 decoder with enable
+dataflow (WHEN ELSE)
+dataflow (WITH SELECT)
+behavioural (IF THEN ELSIF)
+behavioural (CASE WHEN)
+---------------------------------------------------------------------------------------------------------------------
+4:2 priority encoder 
+dataflow (WHEN ELSE)
+dataflow (WITH SELECT)
+behavioural (IF THEN ELSIF)
+behavioural (CASE WHEN) 
+---------------------------------------------------------------------------------------------------------------------

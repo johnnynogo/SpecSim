@@ -1,0 +1,31 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+[*] Fri Dec 25 20:49:26 2026
+[*]
+[dumpfile] "/Users/johnnynogo/Downloads/_SpecSim/SpecSim/labs/lab02/activity1/tb_mux_8_to_1.fst"
+[dumpfile_mtime] "Fri Dec 25 20:42:02 2026"
+[dumpfile_size] 528
+[savefile] "/Users/johnnynogo/Downloads/_SpecSim/SpecSim/labs/lab02/activity1/structural.gtkw"
+[timestart] 0
+[size] 1800 1098
+[pos] -1 -1
+*-24.545309 17100000 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+[treeopen] tb_mux_8_to_1.
+[treeopen] tb_mux_8_to_1.comp_to_test.
+[sst_width] 255
+[signals_width] 218
+[sst_expanded] 1
+[sst_vpaned_height] 333
+@23
+tb_mux_8_to_1.inputs_s[7:0]
+@28
+tb_mux_8_to_1.output_s
+tb_mux_8_to_1.selection_inputs_s[2:0]
+@22
+tb_mux_8_to_1.comp_to_test.inputs[7:0]
+@28
+tb_mux_8_to_1.comp_to_test.n[1:0]
+tb_mux_8_to_1.comp_to_test.output
+tb_mux_8_to_1.comp_to_test.selection_inputs[2:0]
+[pattern_trace] 1
+[pattern_trace] 0

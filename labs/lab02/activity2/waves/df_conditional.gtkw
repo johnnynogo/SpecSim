@@ -1,0 +1,24 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+[*] Sat Dec 26 11:45:31 2026
+[*]
+[dumpfile] "/Users/johnnynogo/Downloads/_SpecSim/SpecSim/labs/lab02/activity2/tb_decoder_3_to_8.fst"
+[dumpfile_mtime] "Sat Dec 26 11:43:33 2026"
+[dumpfile_size] 410
+[savefile] "/Users/johnnynogo/Downloads/_SpecSim/SpecSim/labs/lab02/activity2/waves/df_conditional.gtkw"
+[timestart] 0
+[size] 1800 1098
+[pos] -1 -1
+*-24.457521 -1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+[sst_width] 255
+[signals_width] 136
+[sst_expanded] 1
+[sst_vpaned_height] 333
+@28
+tb_decoder_3_to_8.en_in_s
+@22
+tb_decoder_3_to_8.output_s[7:0]
+@28
+tb_decoder_3_to_8.sel_in_s[2:0]
+[pattern_trace] 1
+[pattern_trace] 0
