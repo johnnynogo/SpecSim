@@ -1,0 +1,22 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+[*] Tue Dec 29 11:46:07 2026
+[*]
+[dumpfile] "/Users/johnnynogo/Downloads/_SpecSim/SpecSim/labs/lab03/hamming_distance/tb_hamming_distance.fst"
+[dumpfile_mtime] "Tue Dec 29 11:45:27 2026"
+[dumpfile_size] 723
+[savefile] "/Users/johnnynogo/Downloads/_SpecSim/SpecSim/labs/lab03/hamming_distance/waves/structural.gtkw"
+[timestart] 0
+[size] 1800 1098
+[pos] -1 -1
+*-22.457521 -1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+[sst_width] 255
+[signals_width] 136
+[sst_expanded] 1
+[sst_vpaned_height] 333
+@22
+tb_hamming_distance.input1_s[7:0]
+tb_hamming_distance.input2_s[7:0]
+tb_hamming_distance.output_s[7:0]
+[pattern_trace] 1
+[pattern_trace] 0

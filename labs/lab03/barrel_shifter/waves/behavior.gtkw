@@ -1,0 +1,25 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+[*] Tue Dec 29 16:26:39 2026
+[*]
+[dumpfile] "/Users/johnnynogo/Downloads/_SpecSim/SpecSim/labs/lab03/barrel_shifter/tb_barrel_shifter.fst"
+[dumpfile_mtime] "Tue Dec 29 16:25:06 2026"
+[dumpfile_size] 425
+[savefile] "/Users/johnnynogo/Downloads/_SpecSim/SpecSim/labs/lab03/barrel_shifter/waves/behavior.gtkw"
+[timestart] 0
+[size] 1800 1098
+[pos] -1 -1
+*-24.449236 -1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+[sst_width] 255
+[signals_width] 128
+[sst_expanded] 1
+[sst_vpaned_height] 333
+@29
+tb_barrel_shifter.amt_s[2:0]
+@22
+tb_barrel_shifter.d_in_s[7:0]
+tb_barrel_shifter.d_out_s[7:0]
+@28
+tb_barrel_shifter.lar_s[1:0]
+[pattern_trace] 1
+[pattern_trace] 0
