@@ -1,0 +1,22 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+[*] Thu Dec 31 11:17:25 2026
+[*]
+[dumpfile] "/Users/johnnynogo/Downloads/_SpecSim/SpecSim/labs/lab03/gray_incrementer/tb_gray_incrementer.fst"
+[dumpfile_mtime] "Thu Dec 31 10:09:22 2026"
+[dumpfile_size] 454
+[savefile] "/Users/johnnynogo/Downloads/_SpecSim/SpecSim/labs/lab03/gray_incrementer/waves/dataflow.gtkw"
+[timestart] 0
+[size] 1800 1098
+[pos] -1 -1
+*-24.457521 -1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+[sst_width] 255
+[signals_width] 136
+[sst_expanded] 1
+[sst_vpaned_height] 333
+@22
+tb_gray_incrementer.binary_s[3:0]
+tb_gray_incrementer.d_in_s[3:0]
+tb_gray_incrementer.d_out_s[3:0]
+[pattern_trace] 1
+[pattern_trace] 0

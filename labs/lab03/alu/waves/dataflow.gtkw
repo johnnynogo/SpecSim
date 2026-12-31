@@ -1,0 +1,24 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+[*] Thu Dec 31 12:29:52 2026
+[*]
+[dumpfile] "/Users/johnnynogo/Downloads/_SpecSim/SpecSim/labs/lab03/alu/tb_alu.fst"
+[dumpfile_mtime] "Thu Dec 31 12:28:31 2026"
+[dumpfile_size] 395
+[savefile] "/Users/johnnynogo/Downloads/_SpecSim/SpecSim/labs/lab03/alu/waves/dataflow.gtkw"
+[timestart] 0
+[size] 1800 1098
+[pos] -1 -1
+*-24.457521 -1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+[sst_width] 255
+[signals_width] 136
+[sst_expanded] 1
+[sst_vpaned_height] 333
+@28
+tb_alu.ctrl_s[2:0]
+@22
+tb_alu.result_s[3:0]
+tb_alu.src0_s[3:0]
+tb_alu.src1_s[3:0]
+[pattern_trace] 1
+[pattern_trace] 0
